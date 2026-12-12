@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=sri
+Comment=Control panel for the neon theme stack and shell plugins
+Exec=sri
+Icon=sri
+Terminal=false
+Categories=Utility;Settings;
+StartupWMClass=sri

@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Panel.qml">Panel.qml</file>
+        <file alias="PluginRow.qml">PluginRow.qml</file>
+        <file alias="BootLayer.qml">BootLayer.qml</file>
+        <file alias="ShortcutOverlay.qml">ShortcutOverlay.qml</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+    </qresource>
+</RCC>
